@@ -38,7 +38,7 @@ h1{
     font-size: 367%;
 }
 div.search{
-    
+    cursor: pointer;
     padding: 18px;
     margin-left: 57px;
     font-size: 148%;
@@ -63,6 +63,7 @@ button{
     border-radius: 100px;
     margin-left: 89px;
     font-size: 115%;
+    cursor: pointer;
 }
 div.adjust{
      margin-left: 5px;
@@ -144,6 +145,7 @@ p{
         border-radius: 25px;
         font-size: 16px;
         box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+        cursor: pointer;
     }
 
     button {
@@ -151,6 +153,7 @@ p{
         height: 50px;
         margin: 0;
         font-size: 16px;
+        cursor: pointer;
     }
 
 
@@ -163,6 +166,7 @@ p{
         padding: 15px;
         border-radius: 20px;
         white-space: nowrap;
+        cursor: pointer;
     }
 
     div.item {

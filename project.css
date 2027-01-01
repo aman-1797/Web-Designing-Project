@@ -240,14 +240,13 @@ div.search placeholder{
     border-radius: 2px;
 }
 
-.destination-grid {
+.more-destinations {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     row-gap: 28px;
     padding-top: 35px;
 }
-
 .destination {
     width: 15%;
     cursor: pointer;
@@ -256,7 +255,7 @@ div.search placeholder{
 .destination p {
     font-size: 18px;
     letter-spacing: 2px;
-
+ 
     margin-bottom: 3px;
 }
 
